@@ -39,12 +39,14 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 # Mechanic entity
 1. Click New -> Entity
-1. Input Mechanic as entity name and click OK
+1. Input **Mechanic** as entity name and click OK
 1. Create new attribute
 1. Set attribute name to user
 1. Set Attribute type: ASSOCIATION
 1. Set Type: User [sec$User]
+
     The User entity is a standard entity used to operate with system users in the CUBA Platform.
+
 1. Set Cardinality: MANY_TO_ONE
 1. Select Mandatory checkbox
 1. Click Add
@@ -62,7 +64,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Save the Mechanic entity by clicking OK
 
 # SparePart entity
-1. Create new entity with Class name: SparePart
+1. Create new entity with Class name: **SparePart**
 1. Add the title attribute as a mandatory and unique String
 1. Add the description attribute: String; check the Unlimited checkbox, so description will have unlimited length
 1. Add the price attribute: mandatory, BigDecimal
@@ -73,7 +75,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Click OK to save the entity
 
 # OrderStatus enum
-To create the Order entity we’ll need to create the OrderStatus enum first.
+To create the Order entity we’ll need to create the **OrderStatus** enum first.
 1. Go to the DATA MODEL section in the navigation panel and click New -> Enumeration
 1. Enter Class Name: OrderStatus
 1. Add values:
