@@ -1,0 +1,12 @@
+# Filter component
+1. Add a few orders to the system
+1. Click Add new condition
+1. Select Client
+1. Set Alex as value for condition for the Client attribute
+1. Click Add new condition, select Description
+1. Change [=] operation to [contains]
+1. Enter a word to Description field
+1. Click Search
+
+The filter is a versatile generic tool for filtering lists of entities, typically used on browser screens. It enables quick data filtering by arbitrary conditions and saving them for repeated use.
+
