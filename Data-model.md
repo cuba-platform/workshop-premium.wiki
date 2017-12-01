@@ -1,4 +1,4 @@
-# Client entity
+## Client entity
 1. Open the DATA MODEL section of the navigation panel
 1. Click New -> Entity
 1. Input Class name: **Client**
@@ -37,7 +37,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Click on DDL Preview tab of the Entity designer
 1. Click OK to save the Client entity
 
-# Mechanic entity
+## Mechanic entity
 1. Click New -> Entity
 1. Input **Mechanic** as entity name and click OK
 1. Create new attribute
@@ -63,7 +63,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Select user for the Mechanic's instance name
 1. Save the Mechanic entity by clicking OK
 
-# SparePart entity
+## SparePart entity
 1. Create new entity with Class name: **SparePart**
 1. Add the title attribute as a mandatory and unique String
 1. Add the description attribute: String; check the Unlimited checkbox, so description will have unlimited length
@@ -88,7 +88,7 @@ To create the Order entity we’ll need to create the **OrderStatus** enum first
 Similar to entities, we can check the generated Java code in the Source tab.
 You can change the source code of enum manually here, and Studio can read it back from the source to its enum model.
 
-# Order entity
+## Order entity
 1. Go to the DATA MODEL section of the navigation panel and click New -> Entity.
 1. Set Order as the Class name
 1. Add new attribute named client 
@@ -122,3 +122,15 @@ You can change the source code of enum manually here, and Studio can read it bac
 1. Check the attributes list of the Order entity: client, mechanic, description, hoursSpent, amount, parts, status
 1. Click OK to save the entity
 
+# Creating the data model
+
+## Generate DB scripts
+1. Click the Generate DB scripts link at the bottom of the DATA MODEL section
+1. CUBA Studio has generated a script to create tables and constraints
+1. Click Save and close
+1. Studio has saved the scripts into a special directory of our project, so we will be able to access them if needed
+
+## Create database
+1. Invoke the Run — Create database action from the menu to create a database
+1. CUBA Studio warns us that the old DB will be deleted, click OK
+Studio outputs process stages to the log. When Build Successful message is shown, our DB is created.
