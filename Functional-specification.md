@@ -6,4 +6,5 @@ The application should meet the following requirements:
 *  Control security permissions for screens, CRUD operations and attributes of records
 *  Perform audit of critical data changes
 *  Provide API for a mobile client
-*  Provud charts and reports functionality
+*  Present data in the form of reports and charts
+
