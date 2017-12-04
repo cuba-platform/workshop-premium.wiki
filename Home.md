@@ -4,8 +4,6 @@ This Hands-on-Lab covers basic and most used features of the CUBA Platform, incl
 
 ### Contents 
 
-[HOME](https://github.com/gerlandiya/workshop-premium/wiki/)
-
 1. BEFORE YOU START
 
       1.1 [Objectives](Objectives)
