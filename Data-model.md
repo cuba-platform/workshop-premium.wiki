@@ -99,7 +99,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 1. Create new entity with **Class name**: _SparePart_
 1. Add the `title` attribute as a mandatory and unique String
-1. Add the `description` attribute: String; check the **Unlimited** checkbox, so `description` will have unlimited length
+1. Add the `description` attribute: String; check the **Unlimited** checkbox, so the description will have unlimited length
 1. Add the `price` attribute: mandatory, BigDecimal
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_11.png)
@@ -149,7 +149,7 @@ You can change the source code of enum manually here, and Studio can read it bac
 
 ### Order entity — description, hoursSpent, amount
 
-1. Add `description` attribute: String, check the **Unlimited length** checkbox, so `description` will have unlimited length
+1. Add `description` attribute: String, check the **Unlimited length** checkbox, so the description will have unlimited length
 1. Add `hoursSpent` attribute: Integer
 1. Add `amount` attribute: BigDecimal
 
