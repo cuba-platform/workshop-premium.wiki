@@ -1,59 +1,51 @@
-1. [Home](https://github.com/gerlandiya/workshop/wiki/)
+1. [INTRO](https://github.com/gerlandiya/workshop/wiki/)
 
-      1.1 [OBJECTIVES](Objectives)
+      1.1 [Objectives](Objectives)
 
-      1.2 [FUNCTIONAL SPECIFICATION](Functional-specification)
+      1.2 [Functional specification](Functional-specification)
 
-      1.3 [DEVELOPMENT ENVIRONMENT](Development-environment)
+      1.3 [Development environment](Development-environment)
 
-      1.4 [GETTING STARTED](Getting-started)
+      1.4 [Getting started](Getting-started)
 
 1. [DEFINING DATA MODEL AND CREATING THE DATABASE](Data-model)
 
-      5.1 [Data model](Data-model)
+      5.1 [Generating the data model](Data-model)
 
       5.2 [Creating the database](Creating-the-data-model)      
 
-      3.1 [Client Entity](Defining-data-model-and-creating-the-database#31-client-entity)
-
-      3.2 [Mechanic Entity](Defining-data-model-and-creating-the-database#32-mechanic-entity)
-
-      3.3 [SparePart Entity](Defining-data-model-and-creating-the-database#33-sparepart-entity)
-
-      3.4 [OrderStatus Enum](Defining-data-model-and-creating-the-database#34-orderstatus-enum)
-
-      3.5 [Order Entity](Defining-data-model-and-creating-the-database#35-order-entity)
-
-      3.6 [Generate DB Scripts and Create the Database](Defining-data-model-and-creating-the-database#36-generate-db-scripts-and-create-the-database)
-
 1. [AUTO-GENERATED CRUD UI](Auto-generated-CRUD-UI)
 
-      4.1 [SparePart CRUD UI](Auto-generated-CRUD-UI#41-sparepart-crud-ui)
+      4.1 [SparePart CRUD UI](Auto-generated-CRUD-UI)
 
-      4.2 [Client CRUD UI](Auto-generated-CRUD-UI#42-client-crud-ui)
+      4.2 [Client CRUD UI](Auto-generated-CRUD-UI)
 
-      4.3 [Mechanic CRUD UI](Auto-generated-CRUD-UI#43-mechanic-crud-ui)
+      4.3 [Mechanic CRUD UI](Auto-generated-CRUD-UI)
 
-      4.4 [Order CRUD UI](Auto-generated-CRUD-UI#44-order-crud-ui)
+      4.4 [Order CRUD UI](Auto-generated-CRUD-UI)
 
-1. [FIRST LAUNCH](First-launch)
+      4.5 [First launch](First-launch-and-CRUD)
 
-      5.1 [Generic Filter](First-launch#51-generic-filter)
+      4.5 [Generic filter](Generic-filter)
 
-      5.2 [Security Setup](First-launch#52-security-setup)
+      4.6 [Actions](Actions)
+
+1. [IDE INTEGRATION](Integration-with-IDE-and-project-structure)
+
+1. [SECURITY SUBSYSTEM](Security)
+
+1. [DEVELOPMENT BEYOND CRUD]
+
+      7.1 [Services](Services)
+
+      7.2 [Charts](Charts)
+
+      7.2 [Reporting](Reporting)
       
-      5.3 [Audit](First-launch#53-audit)
+      7.3 [Full Text Search](Full-Text-Search)
 
-      5.4 [First Launch Conclusion](#54-first-launch-conclusion)
+      7.4 [Audit](Audit)
 
-1. [DEVELOPMENT BEYOND CRUD](Development-beyond-CRUD)
+      7.5 [REST API](REST-API)
 
-      6.1 [Integration with IDE and Project Structure](Development-beyond-CRUD#61-integration-with-ide-and-project-structure)
-
-      6.2 [Customization of Existing Screens and Hot Deploy](Development-beyond-CRUD#62-customization-of-existing-screens-and-hot-deploy)
-
-      6.3 [Business Logic Development](Development-beyond-CRUD#63-business-logic-development)
-      
-      6.4 [REST API](Development-beyond-CRUD#64-rest-api)
-
-1. [Conclusion](Conclusion)
+1. [SUMMARY](Summary)
