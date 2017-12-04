@@ -1,4 +1,4 @@
-1. [INTRO](https://github.com/gerlandiya/workshop/wiki/)
+1. [HOME](https://github.com/gerlandiya/workshop/wiki/)
 
       1.1 [Objectives](Objectives)
 
@@ -34,7 +34,7 @@
 
 1. [SECURITY SUBSYSTEM](Security)
 
-1. [DEVELOPMENT BEYOND CRUD]
+1. DEVELOPMENT BEYOND CRUD
 
       7.1 [Services](Services)
 
