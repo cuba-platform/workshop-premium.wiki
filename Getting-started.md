@@ -1,4 +1,4 @@
-## What is CUBA Platform?
+### What is CUBA Platform?
 CUBA Platform is a high-level Java framework for rapid enterprise software development.
 The platform provides a rich set of features:
 
@@ -11,7 +11,7 @@ The platform provides a rich set of features:
 * REST API
 * Scalable deployment
 
-## What is CUBA Studio?
+### What is CUBA Studio?
 CUBA Studio is a web-based development tool that:
 * Offers a quick way to configure a project and describe data model
 * Manages DB scripts
@@ -35,7 +35,7 @@ You can hide/show the Help panel using menu Help - Show help panel
 
     This is a page where we configure our project.
     The CUBA Platform supports PostgreSQL, MS SQL, Oracle and HSQL databases.
-1. Select checkboxes for reports, fts (full text search) and charts in the Base projects section.
+1. Select checkboxes for reports, fts (full-text search) and charts in the Base projects section.
 
 1. Click OK in the upper part of the page. 
 1. Studio will warn us about changing the project build file, just click OK.
