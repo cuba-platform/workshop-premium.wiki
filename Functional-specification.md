@@ -8,3 +8,16 @@ The application should meet the following requirements:
 *  Provide API for a mobile client
 *  Present data in the form of reports and charts
 
+## Application features
+
+Our application will:
+
+* Have Rich Web UI, with Ajax communication
+* Perform basic CRUD operations
+* Contain the business logic for calculating prices
+* Manage user access rights
+* Present data in the form of reports and charts
+* Have audit capabilities
+* Allow us to create mobile applications or website using REST API
+
+Just three hours, and we are ready for production!
