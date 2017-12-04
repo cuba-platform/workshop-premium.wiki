@@ -58,6 +58,6 @@ You can hide/show the Help panel using menu **Help** - **Show help panel**.
 1. Click OK in the upper part of the page. 
 1. Studio will warn us about changing the project build file, just click OK.
     
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_07.png)
+    ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_07.png)
 
     Studio will automatically add necessary dependencies and regenerate project files for IDE.
