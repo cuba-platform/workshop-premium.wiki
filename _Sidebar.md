@@ -1,7 +1,7 @@
 [Home](https://github.com/gerlandiya/workshop/wiki/)
 
 1. [OBJECTIVES](Objectives)
-1. [CREATING A NEW PROJECT](Creating-a-new-project)
+1. [GETTING STARTED](Getting-started)
 1. [DEFINING DATA MODEL AND CREATING THE DATABASE](Defining-data-model-and-creating-the-database)
 
       3.1 [Client Entity](Defining-data-model-and-creating-the-database#31-client-entity)
