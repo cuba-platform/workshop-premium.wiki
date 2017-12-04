@@ -2,7 +2,7 @@
 
 This Hands-on-Lab covers basic and most used features of the CUBA Platform, including development approach and runtime features of the platform. It will learn you how to accelerate development of enterprise applications, taking bicycle workshop system as an example. 
 
-### Content
+1. [Content](Home)
 
       1.1 [Objectives](Objectives)
 
