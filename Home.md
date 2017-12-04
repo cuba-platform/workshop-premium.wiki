@@ -4,15 +4,13 @@ This Hands-on-Lab covers basic and most used features of the CUBA Platform, incl
 
 ### Contents 
 
-1. BEFORE YOU START
+1. [BEFORE YOU START](Objectives)
 
-      1.1 [Objectives](Objectives)
+      1.1 [Functional specification](Functional-specification)
 
-      1.2 [Functional specification](Functional-specification)
+      1.2 [Development environment](Development-environment)
 
-      1.3 [Development environment](Development-environment)
-
-      1.4 [Getting started](Getting-started)
+      1.3 [Getting started](Getting-started)
 
 1. DEFINING DATA MODEL AND CREATING THE DATABASE
 
