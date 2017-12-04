@@ -6,13 +6,13 @@
 1. Run IntelliJ IDEA
 1. Open menu Configure - Plugins
 
-    ![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/D-ENV_01.png)
+    ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/D-ENV_01.png)
 
 1. Click on Browse repositories
 
-    ![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/D-ENV_02.png)
+    ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/D-ENV_02.png)
 
 1. Find CUBA plugin
 1. Click Install
 
-    ![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/D-ENV_03.png)
+    ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/D-ENV_03.png)
