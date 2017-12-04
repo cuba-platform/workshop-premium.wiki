@@ -1,4 +1,4 @@
-[Home](https://github.com/gerlandiya/workshop/wiki/)
+1. [Home](https://github.com/gerlandiya/workshop/wiki/)
       1.1 [OBJECTIVES](Objectives)
       1.2 [FUNCTIONAL SPECIFICATION](Functional-specification)
       1.3 [DEVELOPMENT ENVIRONMENT](Development-environment)
