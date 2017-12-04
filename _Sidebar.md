@@ -1,4 +1,4 @@
-1. [HOME](https://github.com/gerlandiya/workshop/wiki/)
+1. [HOME](https://github.com/gerlandiya/workshop-premium/wiki/)
 
       1.1 [Objectives](Objectives)
 
