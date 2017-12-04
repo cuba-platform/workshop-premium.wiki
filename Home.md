@@ -2,7 +2,11 @@
 
 This Hands-on-Lab covers basic and most used features of the CUBA Platform, including development approach and runtime features of the platform. It will learn you how to accelerate development of enterprise applications, taking bicycle workshop system as an example. 
 
-1. [Content](Home)
+### Contents 
+
+[HOME](https://github.com/gerlandiya/workshop-premium/wiki/)
+
+1. BEFORE YOU START
 
       1.1 [Objectives](Objectives)
 
@@ -12,13 +16,13 @@ This Hands-on-Lab covers basic and most used features of the CUBA Platform, incl
 
       1.4 [Getting started](Getting-started)
 
-1. [DEFINING DATA MODEL AND CREATING THE DATABASE](Data-model)
+1. DEFINING DATA MODEL AND CREATING THE DATABASE
 
       2.1 [Generating the data model](Data-model)
 
       2.2 [Creating the database](Creating-the-data-model)      
 
-1. [AUTO-GENERATED CRUD UI](Auto-generated-CRUD-UI)
+1. AUTO-GENERATED CRUD UI
 
       3.1 [Screens scaffolding](Auto-generated-CRUD-UI)
 
@@ -30,7 +34,7 @@ This Hands-on-Lab covers basic and most used features of the CUBA Platform, incl
 
 1. [SECURITY SUBSYSTEM](Security)
 
-1. [DEVELOPMENT BEYOND CRUD](Integration-with-IDE-and-project-structure)
+1. DEVELOPMENT BEYOND CRUD
 
       5.1 [Integration with IDE](Integration-with-IDE-and-project-structure)
 
