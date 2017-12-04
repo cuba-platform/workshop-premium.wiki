@@ -12,6 +12,8 @@ The platform provides a rich set of features:
 * REST API
 * Scalable deployment
 
+![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_01.jpg)
+
 ## What is CUBA Studio?
 
 CUBA Studio is a web-based development tool that:
@@ -20,29 +22,42 @@ CUBA Studio is a web-based development tool that:
 * Enables scaffolding and visual design for the user interface
 * Works in parallel with your favourite IDE: IntelliJ IDEA or Eclipse
 
+![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_02.png)
+
 ## Start CUBA Studio
 1. Run CUBA Studio
-1. Click Start in the launcher window
+1. Click **Start** in the launcher window
 1. Go to the browser by clicking the Arrow button
 
+![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_03.png)
+
 ## Create a new project
-1. Click Create New on welcome screen
-1. Fill up project name: workshop
-1. Click OK and you’ll get into the CUBA Studio workspace
+
+1. Click **Create New** on welcome screen
+1. Fill up project name: _workshop_
+1. Click **OK** and you’ll get into the CUBA Studio workspace
+
+![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_04.png)
 
 ## CUBA Studio workspace
+
 Using CUBA Studio you can easily create Entities, Screens and stubs for Services.
-You can hide/show the Help panel using menu Help - Show help panel
-1. Click Edit in the Project Properties section.
+You can hide/show the Help panel using menu **Help** - **Show help panel**.
+
+1. Click **Edit** in the **Project Properties** section.
+
+    ![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_05.png)
 
     This is a page where we configure our project.
     The CUBA Platform supports PostgreSQL, MS SQL, Oracle and HSQL databases.
-1. Select checkboxes for reports, fts (full-text search) and charts in the Base projects section.
+
+    ![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_06.png)
+
+1. Select the checkboxes for **reports**, **fts** (full-text search) and **charts** in the **App components** section.
 
 1. Click OK in the upper part of the page. 
 1. Studio will warn us about changing the project build file, just click OK.
     
+![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_07.png)
+
     Studio will automatically add necessary dependencies and regenerate project files for IDE.
-
-
-
