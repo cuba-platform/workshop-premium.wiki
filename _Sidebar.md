@@ -30,22 +30,22 @@
 
       4.6 [Actions](Actions)
 
-1. [IDE INTEGRATION](Integration-with-IDE-and-project-structure)
-
 1. [SECURITY SUBSYSTEM](Security)
 
-1. DEVELOPMENT BEYOND CRUD
+1. [DEVELOPMENT BEYOND CRUD](Integration-with-IDE-and-project-structure)
 
-      7.1 [Services](Services)
+      6.1 [Integration with IDE](Integration-with-IDE-and-project-structure)
 
-      7.2 [Charts](Charts)
+      6.2 [Services](Services)
 
-      7.2 [Reporting](Reporting)
+      6.3 [Charts](Charts)
+
+      6.4 [Reporting](Reporting)
       
-      7.3 [Full Text Search](Full-Text-Search)
+      6.5 [Full Text Search](Full-Text-Search)
 
-      7.4 [Audit](Audit)
+      6.6 [Audit](Audit)
 
-      7.5 [REST API](REST-API)
+      6.7 [REST API](REST-API)
 
 1. [SUMMARY](Summary)
