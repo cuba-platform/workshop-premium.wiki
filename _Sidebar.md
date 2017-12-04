@@ -1,4 +1,4 @@
-[HOME](https://github.com/gerlandiya/workshop/wiki/)
+1. [HOME](https://github.com/gerlandiya/workshop/wiki/)
 
       1.1 [Objectives](Objectives)
 
@@ -10,36 +10,36 @@
 
 1. [DEFINING DATA MODEL AND CREATING THE DATABASE](Data-model)
 
-      5.1 [Generating the data model](Data-model)
+      2.1 [Generating the data model](Data-model)
 
-      5.2 [Creating the database](Creating-the-data-model)      
+      2.2 [Creating the database](Creating-the-data-model)      
 
 1. [AUTO-GENERATED CRUD UI](Auto-generated-CRUD-UI)
 
-      4.1 [Screens scaffolding](Auto-generated-CRUD-UI)
+      3.1 [Screens scaffolding](Auto-generated-CRUD-UI)
 
-      4.5 [First launch](First-launch-and-CRUD)
+      3.2 [First launch](First-launch-and-CRUD)
 
-      4.5 [Generic filter](Generic-filter)
+      3.3 [Generic filter](Generic-filter)
 
-      4.6 [Actions](Actions)
+      3.4 [Actions](Actions)
 
 1. [SECURITY SUBSYSTEM](Security)
 
 1. [DEVELOPMENT BEYOND CRUD](Integration-with-IDE-and-project-structure)
 
-      6.1 [Integration with IDE](Integration-with-IDE-and-project-structure)
+      5.1 [Integration with IDE](Integration-with-IDE-and-project-structure)
 
-      6.2 [Services](Services)
+      5.2 [Services](Services)
 
-      6.3 [Charts](Charts)
+      5.3 [Charts](Charts)
 
-      6.4 [Reporting](Reporting)
+      5.4 [Reporting](Reporting)
       
-      6.5 [Full Text Search](Full-Text-Search)
+      5.5 [Full Text Search](Full-Text-Search)
 
-      6.6 [Audit](Audit)
+      5.6 [Audit](Audit)
 
-      6.7 [REST API](REST-API)
+      5.7 [REST API](REST-API)
 
 [SUMMARY](Summary)
