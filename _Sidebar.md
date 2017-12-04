@@ -1,4 +1,4 @@
-1. [HOME](https://github.com/gerlandiya/workshop/wiki/)
+[HOME](https://github.com/gerlandiya/workshop/wiki/)
 
       1.1 [Objectives](Objectives)
 
@@ -42,4 +42,4 @@
 
       6.7 [REST API](REST-API)
 
-1. [SUMMARY](Summary)
+[SUMMARY](Summary)
