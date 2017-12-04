@@ -1,3 +1,16 @@
+## What is CUBA Platform?
+CUBA Platform is a high-level Java framework for rapid enterprise software development.
+The platform provides a rich set of features:
+
+* Rich web/desktop UI
+* CRUD
+* Role-based and row-level security
+* Reporting
+* Charts
+* Full-text search
+* REST API
+* Scalable deployment
+
 ## What is CUBA Studio?
 * CUBA Studio – a web-based development tool that
 * Offers a quick way to configure a project and describe data model
