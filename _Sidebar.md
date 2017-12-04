@@ -1,6 +1,6 @@
 [Home](https://github.com/gerlandiya/workshop/wiki/)
 
-1. [FUNCTIONAL SPECIFICATION](Functional-specification)
+1. [OBJECTIVES](Objectives)
 1. [CREATING A NEW PROJECT](Creating-a-new-project)
 1. [DEFINING DATA MODEL AND CREATING THE DATABASE](Defining-data-model-and-creating-the-database)
 
