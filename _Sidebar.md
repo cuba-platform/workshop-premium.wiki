@@ -10,13 +10,13 @@
 
       1.4 [Getting started](Getting-started)
 
-1. [DEFINING DATA MODEL AND CREATING THE DATABASE](Data-model)
+1. DEFINING DATA MODEL AND CREATING THE DATABASE
 
       2.1 [Generating the data model](Data-model)
 
       2.2 [Creating the database](Creating-the-data-model)      
 
-1. [AUTO-GENERATED CRUD UI](Auto-generated-CRUD-UI)
+1. AUTO-GENERATED CRUD UI
 
       3.1 [Screens scaffolding](Auto-generated-CRUD-UI)
 
@@ -28,7 +28,7 @@
 
 1. [SECURITY SUBSYSTEM](Security)
 
-1. [DEVELOPMENT BEYOND CRUD](Integration-with-IDE-and-project-structure)
+1. DEVELOPMENT BEYOND CRUD
 
       5.1 [Integration with IDE](Integration-with-IDE-and-project-structure)
 
