@@ -1,10 +1,17 @@
 1. [Home](https://github.com/gerlandiya/workshop/wiki/)
+
       1.1 [OBJECTIVES](Objectives)
+
       1.2 [FUNCTIONAL SPECIFICATION](Functional-specification)
+
       1.3 [DEVELOPMENT ENVIRONMENT](Development-environment)
+
       1.4 [GETTING STARTED](Getting-started)
+
 1. [DEFINING DATA MODEL AND CREATING THE DATABASE](Data-model)
+
       5.1 [Data model](Data-model)
+
       5.2 [Creating the database](Creating-the-data-model)      
 
       3.1 [Client Entity](Defining-data-model-and-creating-the-database#31-client-entity)
