@@ -33,6 +33,18 @@ IntelliJ IDEA will open the `order-edit.xml` file. We can edit any file of the p
 1. Override method `initNewItem()`
 1. Set status OrderStatus.NEW to the passed order
 
+```java
+public class OrderEdit extends AbstractEditor<Order> {
+
+    @Override
+    protected void initNewItem(Order item) {
+        super.initNewItem(item);
+
+        item.setStatus(OrderStatus.NEW);
+    }
+}
+```
+
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/IDE_04.png)
 
 # Hot deploy
