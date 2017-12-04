@@ -8,6 +8,8 @@ The application should meet the following requirements:
 *  Provide API for a mobile client
 *  Present data in the form of reports and charts
 
+ ![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FS_01.png)
+
 ## Application features
 
 Our application will:
