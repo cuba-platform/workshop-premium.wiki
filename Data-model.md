@@ -56,7 +56,7 @@ You can change the source code of an entity manually, and Studio will read your 
 This tab illustrates preview of SQL script for corresponding table creation.
 
 1. Click on DDL Preview tab of the Entity designer
-1. Click OK to save the Client entity
+1. Click **OK** to save the Client entity
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_07.png)
 
@@ -69,7 +69,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Set **Attribute type**: _ASSOCIATION_
 1. Set Type: _User [sec$User]_
  
-    The User entity is a standard entity used to operate with system users in the CUBA Platform.
+    The `User` entity is a standard entity used to operate with system users in the CUBA Platform.
 
 1. Set Cardinality: _MANY_TO_ONE_
 1. Select **Mandatory** checkbox
@@ -80,7 +80,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 ### Mechanic entity — hourlyRate attribute
 
 1. Click **New** to create attribute
-1. Set **Name**: `hourlyRate`
+1. Set **Name**: _hourlyRate_
 1. Set **Type**: _BigDecimal_
 1. Select **Mandatory** checkbox
 1. Click the **Add** button
@@ -91,7 +91,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 1. Go to the INSTANCE NAME tab
 1. Select `user` for the Mechanic's instance name
-1. Save the Mechanic entity by clicking **OK**
+1. Save the `Mechanic` entity by clicking **OK**
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_10.png)
 
@@ -114,9 +114,9 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 # OrderStatus enum
 
-To create the Order entity we’ll need to create the **OrderStatus** enum first.
+To create the `Order` entity we’ll need to create the `OrderStatus` enum first.
 
-1. Go to the DATA MODEL section in the navigation panel and click New -> Enumeration
+1. Go to the DATA MODEL section in the navigation panel and click **New -> Enumeration**
 1. Enter **Class Name**: _OrderStatus_
 1. Add values:
     * NEW 10
@@ -141,15 +141,15 @@ You can change the source code of enum manually here, and Studio can read it bac
     * **Attribute type**: _ASSOCIATION_
     * **Type**: _Client_
     * **Cardinality**: _MANY_TO_ONE_
-    * **Mandatory**: `true`
+    * **Mandatory**: _true_
     
     ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_15.png)
 
-    Similarly add the mechanic attribute with **Type**: _Mechanic_
+    Similarly, add the mechanic attribute with **Type**: _Mechanic_
 
 ### Order entity — description, hoursSpent, amount
 
-1. Add `description` attribute: String, check the Unlimited length checkbox, so description will have unlimited length
+1. Add `description` attribute: String, check the **Unlimited length** checkbox, so `description` will have unlimited length
 1. Add `hoursSpent` attribute: Integer
 1. Add `amount` attribute: BigDecimal
 
@@ -159,16 +159,16 @@ You can change the source code of enum manually here, and Studio can read it bac
 
 1. Create new attribute: _parts_
      * **Attribute type**: _ASSOCIATION_
-     * **Type**: `SparePart`
+     * **Type**: _SparePart_
      * **Cardinality**: _MANY_TO_MANY_
-1. Click on the Add button
-1. Studio will offer to create a reverse attribute from the SparePart entity to link it to Order, just click No
+1. Click on the **Add** button
+1. Studio will offer to create a reverse attribute from the `SparePart` entity to link it to `Order`, just click No
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_17.png)
 
 ### Order entity — status attribute
 
-1. Create new attribute: _statu_s
+1. Create new attribute: _status_
 1. Set **Attribute type**: _ENUM_
 1. Set **Type**: _OrderStatus_
 1. Click **Add**
