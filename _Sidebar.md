@@ -16,13 +16,7 @@
 
 1. [AUTO-GENERATED CRUD UI](Auto-generated-CRUD-UI)
 
-      4.1 [SparePart CRUD UI](Auto-generated-CRUD-UI)
-
-      4.2 [Client CRUD UI](Auto-generated-CRUD-UI)
-
-      4.3 [Mechanic CRUD UI](Auto-generated-CRUD-UI)
-
-      4.4 [Order CRUD UI](Auto-generated-CRUD-UI)
+      4.1 [Screens scaffolding](Auto-generated-CRUD-UI)
 
       4.5 [First launch](First-launch-and-CRUD)
 
