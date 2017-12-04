@@ -12,7 +12,7 @@ The platform provides a rich set of features:
 * Scalable deployment
 
 ## What is CUBA Studio?
-* CUBA Studio – a web-based development tool that
+CUBA Studio is a web-based development tool that:
 * Offers a quick way to configure a project and describe data model
 * Manages DB scripts
 * Enables scaffolding and visual design for the user interface
