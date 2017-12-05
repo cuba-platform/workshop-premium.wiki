@@ -5,7 +5,7 @@
 1. Click **Save and close**
 1. Studio has saved the scripts into a special directory of our project, so we will be able to access them if needed
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DB_01.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DB_01.png)
 
 ### Create Database
 
@@ -13,6 +13,6 @@
 1. CUBA Studio warns us that the old DB will be deleted, click **OK**
 Studio outputs process stages to the log. When **Build Successful** message is shown, our DB is created.
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DB_02.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DB_02.png)
 
 [next →](Auto-generated-CRUD-UI)

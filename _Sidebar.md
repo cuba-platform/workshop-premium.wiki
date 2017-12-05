@@ -1,4 +1,4 @@
-[HOME](https://github.com/gerlandiya/workshop-premium/wiki/)
+[HOME](https://github.com/cuba-platform/workshop-premium/wiki/)
 
 1. [BEFORE YOU START](Objectives)
 

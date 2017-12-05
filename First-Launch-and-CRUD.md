@@ -4,7 +4,7 @@ The system [login screen](https://doc.cuba-platform.com/manual-latest/login_scre
 
 1. Click **Submit** to login
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_01.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FL_01.png)
 
 ### Orders Browser
 
@@ -12,7 +12,7 @@ Since we have not changed the application [menu](https://doc.cuba-platform.com/m
 
 1. Open Application — Orders from the menu
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_02.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FL_02.png)
 
 This is a standard browser screen with a filter on top and a table below.
 
@@ -22,7 +22,7 @@ This is a standard browser screen with a filter on top and a table below.
 1. Select Status: New
 1. Click button […] to select a client for the order
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_03.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FL_03.png)
 
 ## Clients Browser
 
@@ -36,7 +36,7 @@ So far we don’t have any clients. Let's create one.
 1. Click **OK**
 1. Click **Select** to set client to the order
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_04.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FL_04.png)
 
 ## Assign Mechanic for the Order
 
@@ -49,7 +49,7 @@ You are now back to the Order editor screen
 1. Click **OK**
 1. Select mechanic for the order
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_05.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FL_05.png)
 
 You can go back to any of opened screens using the navigation at the top of the screen.
 
@@ -58,7 +58,7 @@ You can go back to any of opened screens using the navigation at the top of the 
 1. Fulfil some description and set the New status 
 1. Click **OK** to save the order
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_06.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FL_06.png)
 
 This is a small working CRUD application that writes data to the database and allows you to simply keep track of orders.
 

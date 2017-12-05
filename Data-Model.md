@@ -5,14 +5,14 @@
 1. Input **Class name**: _Client_
 1. Click **OK**
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_01.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_01.png)
 
 ### Entity Designer
 
 Here we can specify a parent class and corresponding table in the database, define attributes for an entity 
 and manage other options.
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_02.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_02.png)
 
 Our class inherits [`StandardEntity`](https://doc.cuba-platform.com/manual-latest/base_entity_classes.html) ̶  the service class which supports [soft deletion](https://doc.cuba-platform.com/manual-latest/soft_deletion.html) and contains a number of platform internal attributes (`createTs`, `createdBy` and others).
 
@@ -25,14 +25,14 @@ Attribute editor enables us to create or edit attribute and its parameters, such
 1. Select the **Mandatory** checkbox
 1. Click **Add**
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_03.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_03.png)
 
 Similarly, we add `phoneNumber` and `email`.
 
 1. Add `phoneNumber` as a mandatory attribute with the length of 20 and unique flag.
 1. Add `email` as a mandatory attribute with the length of 50 and flagged as unique.
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_04.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_04.png)
 
 ### Instance Name
 
@@ -40,7 +40,7 @@ The [instance name](https://doc.cuba-platform.com/manual-latest/entity_class_ann
 1. Go to the INSTANCE NAME tab
 1. Select `name` and `phoneNumber`
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_05.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_05.png)
 
 ### Generated Source Code for the Client Entity
 
@@ -49,7 +49,7 @@ The [instance name](https://doc.cuba-platform.com/manual-latest/entity_class_ann
 This is a regular Java class, annotated with the `javax.persistence` annotations and supplemented by CUBA annotations.
 You can change the source code of an entity manually, and Studio will read your changes and apply those back to the model.
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_06.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_06.png)
 
 ### DDL Scripts
 
@@ -58,7 +58,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Click on DDL Preview tab of the Entity designer
 1. Click **OK** to save the Client entity
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_07.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_07.png)
 
 # Mechanic Entity
 
@@ -75,7 +75,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Select **Mandatory** checkbox
 1. Click **Add**
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_08.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_08.png)
 
 ### Mechanic Entity — hourlyRate attribute
 
@@ -85,7 +85,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Select **Mandatory** checkbox
 1. Click the **Add** button
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_09.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_09.png)
 
 ### Mechanic Entity — Instance Name
 
@@ -93,7 +93,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Select `user` for the Mechanic's instance name
 1. Save the `Mechanic` entity by clicking **OK**
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_10.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_10.png)
 
 # SparePart Entity
 
@@ -102,7 +102,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Add the `description` attribute: String; check the **Unlimited** checkbox, so the description will have unlimited length
 1. Add the `price` attribute: mandatory, BigDecimal
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_11.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_11.png)
 
 ### SparePart Entity — Instance Name
 
@@ -110,7 +110,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Select the `title` attribute for the SparePart instance name
 1. Click **OK** to save the entity
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_12.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_12.png)
 
 # OrderStatus Enum
 
@@ -124,14 +124,14 @@ To create the `Order` entity we’ll need to create the `OrderStatus` [enum](htt
     * READY 30
 1. Click **OK**
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_13.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_13.png)
 
 ### OrderStatus Enum — Source Code
 
 Similar to entities, we can check the generated Java code in the SOURCE tab.
 You can change the source code of enum manually here, and Studio can read it back from the source to its enum model.
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_14.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_14.png)
 
 # Order Entity
 
@@ -143,7 +143,7 @@ You can change the source code of enum manually here, and Studio can read it bac
     * **Cardinality**: _MANY_TO_ONE_
     * **Mandatory**: _true_
     
-    ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_15.png)
+    ![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_15.png)
 
     Similarly, add the mechanic attribute with **Type**: _Mechanic_
 
@@ -153,7 +153,7 @@ You can change the source code of enum manually here, and Studio can read it bac
 1. Add `hoursSpent` attribute: Integer
 1. Add `amount` attribute: BigDecimal
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_16.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_16.png)
 
 ### Order Entity — parts attribute
 
@@ -164,7 +164,7 @@ You can change the source code of enum manually here, and Studio can read it bac
 1. Click on the **Add** button
 1. Studio will offer to create a reverse attribute from the `SparePart` entity to link it to `Order`, just click No
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_17.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_17.png)
 
 ### Order Entity — status attribute
 
@@ -173,7 +173,7 @@ You can change the source code of enum manually here, and Studio can read it bac
 1. Set **Type**: _OrderStatus_
 1. Click **Add**
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_18.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_18.png)
 
 ### Order Entity — Done
 
@@ -181,6 +181,6 @@ You can change the source code of enum manually here, and Studio can read it bac
 1. Check the attributes list of the `Order` entity: `client`, `mechanic`, `description`, `hoursSpent`, `amount`, `parts`, `status`
 1. Click **OK** to save the entity
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_19.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/DM_19.png)
 
 [next →](Creating-the-Database) 

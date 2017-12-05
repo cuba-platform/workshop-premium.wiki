@@ -3,7 +3,7 @@ Our system stores information about spare parts, but there are quite a few of th
 The CUBA Platform includes the [**Full-Text Search**](https://doc.cuba-platform.com/fts-latest/) module based on Apache Lucene. It [indexes](https://doc.cuba-platform.com/fts-latest/indexing.html) content, including files of different formats, and enables text [search](https://doc.cuba-platform.com/fts-latest/search.html) using this index.
 Search results are filtered according to security constraints.
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_01.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FTS_01.png)
 
 ### Add Spare Parts
 
@@ -11,7 +11,7 @@ Search results are filtered according to security constraints.
 1. Add some spare parts
 1. Use these spare parts in random orders
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_02.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FTS_02.png)
 
 ## Configure FTS Index
 
@@ -21,7 +21,7 @@ Search results are filtered according to security constraints.
 1. By default, Studio has added all our entities to the index configuration. From this screen, we can manage entities and fields that will be indexed
 1. Click **OK**
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_03.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FTS_03.png)
 
 ## Enable Full-Text Search for the Application
 
@@ -33,7 +33,7 @@ The further configuration will be done via the CUBA interface.
 1. Open **FtsManager**
 1. Change the **Enabled** property to `true`
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_04.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FTS_04.png)
 
 ## Add Records to Index
 
@@ -43,7 +43,7 @@ The further configuration will be done via the CUBA interface.
 1. The system will display the current number of indexed records
 1. Click **Close**
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_05.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FTS_05.png)
 
 ## FTS in Action
 
@@ -53,7 +53,7 @@ The further configuration will be done via the CUBA interface.
 1. Let's find something, for example, _chainring_. 
 1. You will see the screen with search results, which contains not only spare parts but also orders that have spare parts with this word in its name
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_06.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FTS_06.png)
 
 ## FTS Integration with [Filters](https://doc.cuba-platform.com/manual-latest/gui_Filter.html#gui_Filter_fts)
 
@@ -66,7 +66,7 @@ But what if we want to search only for spare parts?
 1. Click **Search**
 1. The table will display records that contain _fork_ in their description
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_07.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FTS_07.png)
 
 So, now mechanics will be able to find spare parts by description quickly.
 

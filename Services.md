@@ -7,7 +7,7 @@ To use mechanic hourly rate, we’ll need to load this attribute, so we need to 
 1. Include the `hourlyRate` attribute to the view
 1. Click **OK** to save the view
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/S_01.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/S_01.png)
 
 ## Generate Service Stub
 
@@ -17,14 +17,14 @@ Business logic changes can happen very often, so it would be better to put it in
 1. Click **New -> Service**
 1. Change the last part of Interface name to `OrderService`
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/S_02.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/S_02.png)
 
 ## Service Interface and Bean Generation
 
 In the INTERFACE tab, we can see the source code of the service interface, the BEAN tab shows its implementation. The interface will be located in the **global** module, its implementation - in the **core** module. 
 The service will be available for invocation for all clients that are connected to the [middle tier](https://doc.cuba-platform.com/manual-latest/middleware.html) of our application (web-client, portal, mobile clients or integration with third-party applications).
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/S_03.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/S_03.png)
 
 ## Add Method to a Service
 
@@ -47,7 +47,7 @@ public interface OrderService {
 }
 ```
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/S_04.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/S_04.png)
 
 ## Service Method Implementation
 
@@ -86,7 +86,7 @@ public class OrderServiceBean implements OrderService {
 }
 ```
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/S_05.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/S_05.png)
 
 ## Call the Service Method from UI
 
@@ -114,7 +114,7 @@ public class OrderEdit extends AbstractEditor<Order> {
 }
 ```
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/S_06.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/S_06.png)
 
 ## Test the Service Call
 
@@ -126,6 +126,6 @@ public class OrderEdit extends AbstractEditor<Order> {
 
 We can see a newly calculated value of the amount in the table:
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/S_07.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/S_07.png)
 
 [next →](Charts) 

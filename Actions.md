@@ -9,7 +9,7 @@ The standard screens contain **Create**, **Edit**, and **Remove** [actions](http
 1. Specify `id` as _excel_ for this action
 1. Click **OK**
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_08.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FL_08.png)
 
 ## Excel Action
 
@@ -22,6 +22,6 @@ The platform has [standard actions](https://doc.cuba-platform.com/manual-latest/
 1. Open/Reopen the Orders screen
 1. Click **Excel** to [export](https://doc.cuba-platform.com/manual-latest/list_actions.html#excelAction) your orders to an XLSX file
 
-![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_09.png)
+![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FL_09.png)
 
 [next →](Security)
