@@ -14,7 +14,7 @@ The application should meet the following requirements:
 
 Our application will:
 
-* Have Rich Web UI, with Ajax communication
+* Have Rich Web UI
 * Perform basic CRUD operations
 * Contain the business logic for calculating prices
 * Manage user access rights
