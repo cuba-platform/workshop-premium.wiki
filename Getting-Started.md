@@ -49,7 +49,7 @@ You can hide/show the Help panel using menu **Help** - **Show help panel**.
     ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_05.png)
 
     This is a page where we configure our project.
-    The CUBA Platform supports PostgreSQL, MS SQL, Oracle and HSQL databases.
+    The CUBA Platform [supports](https://doc.cuba-platform.com/manual-latest/dbms_types.html) PostgreSQL, MS SQL, Oracle and HSQL databases.
 
     ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_06.png)
 
