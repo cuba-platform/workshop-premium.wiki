@@ -1,6 +1,7 @@
 [HOME](https://github.com/gerlandiya/workshop-premium/wiki/)
 
 1. [BEFORE YOU START](Objectives)
+
       1.1 [Functional Specification](Functional-Specification)
 
       1.2 [Development Environment](Development-Environment)
