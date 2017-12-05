@@ -1,4 +1,4 @@
-The platform has built-in functionality to manage users and access rights. This functionality is available from the **Administration** menu.
+The platform has built-in functionality to manage [users](https://doc.cuba-platform.com/manual-latest/users.html) and [access rights](https://doc.cuba-platform.com/manual-latest/security_subsystem.html). This functionality is available from the **Administration** menu.
 
 The CUBA platform security model is role-based and controls CRUD permissions for entities, attributes, menu items and screen components and supports custom access restrictions.
 
@@ -6,9 +6,9 @@ All security settings can be configured at runtime. There is also an additional 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_01.png)
 
-## Mechanic role
+## Mechanic Role
 
-We need the **Mechanic** role for our application. A Mechanic will be able to modify an order and specify the number of hours they spent, and add or remove spare parts. The Mechanic role will have limited administrative functions. Only **admin** will be allowed to create orders, clients and spare parts.
+We need the **Mechanic** [role](https://doc.cuba-platform.com/manual-latest/roles.html) for our application. A Mechanic will be able to modify an order and specify the number of hours they spent, and add or remove spare parts. The Mechanic role will have limited administrative functions. Only **admin** will be allowed to create orders, clients and spare parts.
 
 1. Open Administration — Roles from the menu
 1. Click **Create**
@@ -16,9 +16,9 @@ We need the **Mechanic** role for our application. A Mechanic will be able to mo
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_02.png)
 
-## Screen permissions
+## Screen Permissions
 
-We want to restrict access to administration screens for all Mechanic users, so let’s forbid the **Administration** menu and **Reports** menu items. Also, mechanics don’t need access to the mechanics and clients browsers, let’s forbid the corresponding screens.
+We want to [restrict access](https://doc.cuba-platform.com/manual-latest/permissions.html) to administration screens for all Mechanic users, so let’s forbid the **Administration** menu and **Reports** menu items. Also, mechanics don’t need access to the mechanics and clients browsers, let’s forbid the corresponding screens.
 
 1. Select **Reports** row in the table with **Screens**
 1. Select **deny** checkbox at the right
@@ -26,7 +26,7 @@ We want to restrict access to administration screens for all Mechanic users, so 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_03.png)
 
-## CRUD permissions
+## CRUD Permissions
 
 1. Open the **Entities** tab
 1. Select the `Client` entity and forbid **create**, **update** and **delete** operations
@@ -35,7 +35,7 @@ We want to restrict access to administration screens for all Mechanic users, so 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_04.png)
 
-## Attribute permissions
+## Attribute Permissions
 
 1. Open the **Attributes** tab
 1. Select `Order` row and tick read-only for `client`, `mechanic` and `description`
@@ -44,7 +44,7 @@ We want to restrict access to administration screens for all Mechanic users, so 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_05.png)
 
-### New user
+### New User
 
 1. Open Administration — Users from the menu
 1. Click **Create**
@@ -57,7 +57,7 @@ We want to restrict access to administration screens for all Mechanic users, so 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_06.png)
 
-### Role-based security in action
+### Role-based Security in Action
 
 1. Log in to the system as Jack
 1. **Reports** and **Administration** menus are now hidden
@@ -68,9 +68,9 @@ We want to restrict access to administration screens for all Mechanic users, so 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_07.png)
 
-## Row level security
+## Row Level Security
 
-What about the visibility of orders for the mechanic? Let’s limit the list of displayed orders to the logged in mechanic's orders only. We will use the access group mechanism for this.
+What about the visibility of orders for the mechanic? Let’s limit the list of displayed orders to the logged in mechanic's orders only. We will use the [Access Group](https://doc.cuba-platform.com/manual-latest/groups.html) mechanism for this.
 
 1. Log out of the system
 1. Log in as admin
@@ -80,7 +80,7 @@ What about the visibility of orders for the mechanic? Let’s limit the list of 
 
 The groups have the hierarchical structure, where each element defines a set of constraints, allowing controlling access to individual entity instances (at the row level).
 
-### Create an access group
+### Create an Access Group
 
 1. Click Create — New
 1. Set Name: Mechanics
@@ -88,9 +88,9 @@ The groups have the hierarchical structure, where each element defines a set of 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_09.png)
 
-### Add constraint for the access group
+### Add Constraint for the Access Group
 
-1. Open the Constraints tab for the newly created group
+1. Open the [Constraints](https://doc.cuba-platform.com/manual-latest/constraints.html) tab for the newly created group
 1. Click **Create** in the Constraints tab
 1. Select Entity Name: `workshop$Order`
 1. We can define what operation type we want to assign restriction to. Keep Operation Type: Read
@@ -98,8 +98,6 @@ The groups have the hierarchical structure, where each element defines a set of 
 1. Click the **Constraint Wizard** link
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_10.png)
-
-### Add constraint for the access group
 
 1. Click **Add**
 1. Expand the Mechanic field and select the child _User_ attribute
@@ -111,7 +109,7 @@ The groups have the hierarchical structure, where each element defines a set of 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_11.png)
 
-### Assign group to the user
+### Assign Group to the User
 
 1. Open Administration — Users from the menu
 1. Edit the user with login: jack
@@ -122,7 +120,7 @@ The groups have the hierarchical structure, where each element defines a set of 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_12.png)
 
-### Create a mechanic for the user
+### Create a Mechanic for the User
 
 1. Open Application — Mechanics from the menu
 1. Click **Create**
@@ -132,7 +130,7 @@ The groups have the hierarchical structure, where each element defines a set of 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_13.png)
 
-### Create an order for the mechanic
+### Create an Order for the Mechanic
 
 1. Open Application — Orders from the menu
 1. Create an order for Jack
@@ -140,7 +138,7 @@ The groups have the hierarchical structure, where each element defines a set of 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_14.png)
 
-### Row level security in action
+### Row Level Security in Action
 
 We have restricted access to particular orders only for the mechanics who perform them. The access groups functionality allows you to configure the Row-level security in your application completely transparent for your application code without interfering with a screen code.
 
@@ -150,4 +148,4 @@ We have restricted access to particular orders only for the mechanics who perfor
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_15.png)
 
-[next →](Integration-with-IDE-and-project-structure) 
+[next →](Integration-with-IDE-and-Project-Structure) 
