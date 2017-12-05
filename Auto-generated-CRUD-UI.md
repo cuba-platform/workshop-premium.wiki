@@ -126,3 +126,5 @@ Let’s compile and launch it!
 1. Open the application by clicking a link in the bottom part of Studio.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/UI_12.png)
+
+[next →](First-launch-and-CRUD) 
