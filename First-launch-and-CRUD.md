@@ -63,3 +63,5 @@ This is a small working CRUD application that writes data to the database and al
 
 We can search for orders using our Filter.
 Table component enables us to hide and change the width of columns. Also, our table is sortable.
+
+[next →](Generic-filter) 
