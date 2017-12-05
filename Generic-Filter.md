@@ -9,7 +9,7 @@
 1. Enter a word to Description field
 1. Click **Search**
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/FL_07.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/FL_07.png)
 
 The [Filter](https://doc.cuba-platform.com/manual-latest/gui_Filter.html) is a versatile generic tool for filtering lists of entities, typically used on browser screens. It enables quick data filtering by arbitrary conditions and saving them for repeated use.
 

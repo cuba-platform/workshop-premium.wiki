@@ -8,7 +8,7 @@ A rare business application goes without reports. That’s why our mechanic has 
 1. Select Report type: **Report for list of entities selected by query**
 1. Click **Set query**
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/R_01.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/R_01.png)
 
 ## Report Query Builder
 
@@ -23,7 +23,7 @@ A rare business application goes without reports. That’s why our mechanic has 
 1. Click **OK**
 1. Click **Next**
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/R_02.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/R_02.png)
 
 ### Select Attributes for Report
 
@@ -31,11 +31,11 @@ A rare business application goes without reports. That’s why our mechanic has 
 1. Click **OK**
 1. Click **Next**
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/R_03.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/R_03.png)
 
 Click **Save** to save the report
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/R_04.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/R_04.png)
 
 ## Change Parameter Names
 
@@ -49,7 +49,7 @@ The Wizard will open the report editor so that we can make additional changes if
 1. Set Parameter Name: `End date`
 1. Click **OK**
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/R_05.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/R_05.png)
 
 ### Set Up Cross Parameter Validation 
 
@@ -70,7 +70,7 @@ if (startDateAfterEndDate) {
 }
 ```
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/R_06.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/R_06.png)
 
 ## Run Report
 
@@ -80,7 +80,7 @@ if (startDateAfterEndDate) {
 1. Enter Start date and End date
 1. Click **Run report**
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/R_07.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/R_07.png)
 
 The system has generated an XSLX file, we can download it and view its content. Due to the fact that the report templates have the same format as the one that is required for the output, we can easily prepare templates from customer’s report examples.
 
@@ -90,6 +90,6 @@ You can also create reports manually using the [**Report editor**](https://doc.c
 
 Also, using the Report editor you can specify users who will have access to the report, and system screens where it should appear.
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/R_08.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/R_08.png)
 
 [next →](Full-Text-Search) 

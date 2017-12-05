@@ -1,7 +1,7 @@
 Let’s assume our mechanic uses and likes the application but now he wants to add statistics. He wants a chart showing the number of orders per mechanic to reward them at the end of the month. To implement this functionality we’ll use the [**charts**](https://doc.cuba-platform.com/charts-latest/index.html) module of the CUBA platform, based on AmCharts.
 It allows us to display interactive charts in a web application based on system data and specify chart configuration via XML.
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/CH_01.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/CH_01.png)
 
 ## Add Chart Component to Screen
 
@@ -15,7 +15,7 @@ Let’s place the work distribution chart on the Mechanics browser screen.
 1. Set width 100% and height 200px using **Properties** panel
 1. Click **Apply** to save the screen
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/CH_02.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/CH_02.png)
 
 ## Load Data for Chart
 
@@ -30,11 +30,11 @@ To [load data](https://doc.cuba-platform.com/charts-latest/chart_data_binding.ht
 1. Click **OK** 
 1. Apply the changes
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/CH_03.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/CH_03.png)
 
 Go back to the LAYOUT tab and set the newly created datasource for the chart.
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/CH_04.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/CH_04.png)
 
 ## Adding Legend for Chart
 
@@ -54,11 +54,11 @@ Go back to the LAYOUT tab and set the newly created datasource for the chart.
 </chart:pieChart>
 ```
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/CH_05.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/CH_05.png)
 
 Reopen Application — Mechanics mechanic browser.
 Now we know exactly who should get a bonus.
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/CH_06.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/CH_06.png)
 
 [next →](Reporting)

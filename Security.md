@@ -4,7 +4,7 @@ The CUBA platform security model is role-based and controls CRUD permissions for
 
 All security settings can be configured at runtime. There is also an additional facility to control row level access.
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_01.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_01.png)
 
 ## Mechanic Role
 
@@ -14,7 +14,7 @@ We need the **Mechanic** [role](https://doc.cuba-platform.com/manual-latest/role
 1. Click **Create**
 1. Set Name: _Mechanic_
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_02.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_02.png)
 
 ## Screen Permissions
 
@@ -24,7 +24,7 @@ We want to [restrict access](https://doc.cuba-platform.com/manual-latest/permiss
 1. Select **deny** checkbox at the right
 1. Similarly deny access to **Administration**, **Clients** and **Mechanics**
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_03.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_03.png)
 
 ## CRUD Permissions
 
@@ -33,7 +33,7 @@ We want to [restrict access](https://doc.cuba-platform.com/manual-latest/permiss
 1. Same for the `Mechanic` and `SparePart` entities
 1. For `Order` entity, we’ll restrict only **create** and **delete**
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_04.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_04.png)
 
 ## Attribute Permissions
 
@@ -42,7 +42,7 @@ We want to [restrict access](https://doc.cuba-platform.com/manual-latest/permiss
 1. Set **hide** for `amount` attribute
 1. Click **OK** to save the role
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_05.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_05.png)
 
 ### New User
 
@@ -55,7 +55,7 @@ We want to [restrict access](https://doc.cuba-platform.com/manual-latest/permiss
 1. Click **OK** to save the user
 1. Click on exit icon at the top right corner of application window
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_06.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_06.png)
 
 ### Role-based Security in Action
 
@@ -66,7 +66,7 @@ We want to [restrict access](https://doc.cuba-platform.com/manual-latest/permiss
 1. The **description**, **client** and **mechanic** fields are read-only
 1. The **amount** field is hidden
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_07.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_07.png)
 
 ## Row Level Security
 
@@ -76,7 +76,7 @@ What about the visibility of orders for the mechanic? Let’s limit the list of 
 1. Log in as admin
 1. Open Administration — Access Groups from the menu
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_08.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_08.png)
 
 The groups have the hierarchical structure, where each element defines a set of constraints, allowing controlling access to individual entity instances (at the row level).
 
@@ -86,7 +86,7 @@ The groups have the hierarchical structure, where each element defines a set of 
 1. Set Name: Mechanics
 1. Click **OK**
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_09.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_09.png)
 
 ### Add Constraint for the Access Group
 
@@ -97,7 +97,7 @@ The groups have the hierarchical structure, where each element defines a set of 
 1. Keep the **Check in database** check type to perform check on the database level, e.g. delete and update operations
 1. Click the **Constraint Wizard** link
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_10.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_10.png)
 
 1. Click **Add**
 1. Expand the Mechanic field and select the child _User_ attribute
@@ -107,7 +107,7 @@ The groups have the hierarchical structure, where each element defines a set of 
 1. Click **Test Constraint**
 1. If test shows that constraint is valid, then click **OK**
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_11.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_11.png)
 
 ### Assign Group to the User
 
@@ -118,7 +118,7 @@ The groups have the hierarchical structure, where each element defines a set of 
 1. Click **Select**
 1. Click **OK** to save the user
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_12.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_12.png)
 
 ### Create a Mechanic for the User
 
@@ -128,7 +128,7 @@ The groups have the hierarchical structure, where each element defines a set of 
 1. Set Hourly Rate
 1. Click **OK** to save the mechanic
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_13.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_13.png)
 
 ### Create an Order for the Mechanic
 
@@ -136,7 +136,7 @@ The groups have the hierarchical structure, where each element defines a set of 
 1. Create an order for Jack
 1. Log out of the system
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_14.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_14.png)
 
 ### Row Level Security in Action
 
@@ -146,6 +146,6 @@ We have restricted access to particular orders only for the mechanics who perfor
 1. Open Application — Orders from the menu
 1. We see only one order for Jack!
 
-![](https://github.com/cuba-platform/workshop-premium/master/screenshots/SS_15.png)
+![](https://github.com/cuba-platform/workshop-premium/raw/master/screenshots/SS_15.png)
 
 [next →](Integration-with-IDE-and-Project-Structure) 
