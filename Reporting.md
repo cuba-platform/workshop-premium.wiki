@@ -91,3 +91,5 @@ You can also create reports manually using the **Report editor**.  Data can be e
 Also, using the Report editor you can specify users who will have access to the report, and system screens where it should appear.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/R_08.png)
+
+[next →](Full-Text-Search) 
