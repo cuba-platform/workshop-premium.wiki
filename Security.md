@@ -149,3 +149,5 @@ We have restricted access to particular orders only for the mechanics who perfor
 1. We see only one order for Jack!
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/SS_15.png)
+
+[next →](Integration-with-IDE-and-project-structure) 
