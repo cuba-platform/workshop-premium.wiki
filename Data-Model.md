@@ -1,4 +1,4 @@
-# Client entity
+# Client Entity
 
 1. Open the DATA MODEL section of the navigation panel
 1. Click **New -> Entity**
@@ -7,7 +7,7 @@
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_01.png)
 
-### Entity designer
+### Entity Designer
 
 Here we can specify a parent class and corresponding table in the database, define attributes for an entity 
 and manage other options.
@@ -16,7 +16,7 @@ and manage other options.
 
 Our class inherits [`StandardEntity`](https://doc.cuba-platform.com/manual-latest/base_entity_classes.html) ̶  the service class which supports [soft deletion](https://doc.cuba-platform.com/manual-latest/soft_deletion.html) and contains a number of platform internal attributes (`createTs`, `createdBy` and others).
 
-### Attribute editor
+### Attribute Editor
 
 Attribute editor enables us to create or edit attribute and its parameters, such as Attribute type, Java Type, Read-only, Mandatory, Unique, etc.
 
@@ -34,7 +34,7 @@ Similarly, we add `phoneNumber` and `email`.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_04.png)
 
-### Instance name
+### Instance Name
 
 The [instance name](https://doc.cuba-platform.com/manual-latest/entity_class_annotations.html#namePattern_annotation) is a default string representation of Entity for user interface (tables, dropdown lists, etc).
 1. Go to the INSTANCE NAME tab
@@ -42,7 +42,7 @@ The [instance name](https://doc.cuba-platform.com/manual-latest/entity_class_ann
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_05.png)
 
-### Generated source code for the Client entity
+### Generated Source Code for the Client Entity
 
 1. Click on the SOURCE tab of the Entity designer
 
@@ -60,7 +60,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_07.png)
 
-# Mechanic entity
+# Mechanic Entity
 
 1. Click **New -> Entity**
 1. Input _Mechanic_ as entity name and click **OK**
@@ -77,7 +77,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_08.png)
 
-### Mechanic entity — hourlyRate attribute
+### Mechanic Entity — hourlyRate attribute
 
 1. Click **New** to create attribute
 1. Set **Name**: _hourlyRate_
@@ -87,7 +87,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_09.png)
 
-### Mechanic entity — instance name
+### Mechanic Entity — Instance Name
 
 1. Go to the INSTANCE NAME tab
 1. Select `user` for the Mechanic's instance name
@@ -95,7 +95,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_10.png)
 
-# SparePart entity
+# SparePart Entity
 
 1. Create new entity with **Class name**: _SparePart_
 1. Add the `title` attribute as a mandatory and unique String
@@ -104,7 +104,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_11.png)
 
-### SparePart entity — instance name
+### SparePart Entity — Instance Name
 
 1. Go to the INSTANCE NAME tab
 1. Select the `title` attribute for the SparePart instance name
@@ -112,7 +112,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_12.png)
 
-# OrderStatus enum
+# OrderStatus Enum
 
 To create the `Order` entity we’ll need to create the `OrderStatus` [enum](https://doc.cuba-platform.com/manual-latest/enum_attributes.html) first.
 
@@ -126,14 +126,14 @@ To create the `Order` entity we’ll need to create the `OrderStatus` [enum](htt
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_13.png)
 
-### OrderStatus enum — source code
+### OrderStatus Enum — Source Code
 
 Similar to entities, we can check the generated Java code in the SOURCE tab.
 You can change the source code of enum manually here, and Studio can read it back from the source to its enum model.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_14.png)
 
-# Order entity
+# Order Entity
 
 1. Go to the DATA MODEL section of the navigation panel and click **New -> Entity**.
 1. Set _Order_ as the **Class name**
@@ -147,7 +147,7 @@ You can change the source code of enum manually here, and Studio can read it bac
 
     Similarly, add the mechanic attribute with **Type**: _Mechanic_
 
-### Order entity — description, hoursSpent, amount
+### Order Entity — description, hoursSpent, amount
 
 1. Add `description` attribute: String, check the **Unlimited length** checkbox, so the description will have unlimited length
 1. Add `hoursSpent` attribute: Integer
@@ -155,7 +155,7 @@ You can change the source code of enum manually here, and Studio can read it bac
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_16.png)
 
-### Order entity — parts attribute
+### Order Entity — parts attribute
 
 1. Create new attribute: _parts_
      * **Attribute type**: _ASSOCIATION_
@@ -166,7 +166,7 @@ You can change the source code of enum manually here, and Studio can read it bac
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_17.png)
 
-### Order entity — status attribute
+### Order Entity — status attribute
 
 1. Create new attribute: _status_
 1. Set **Attribute type**: _ENUM_
@@ -175,7 +175,7 @@ You can change the source code of enum manually here, and Studio can read it bac
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_18.png)
 
-### Order entity — done
+### Order Entity — Done
 
 1. Set the instance name for the `Order` entity to its `description` attribute
 1. Check the attributes list of the `Order` entity: `client`, `mechanic`, `description`, `hoursSpent`, `amount`, `parts`, `status`
@@ -183,4 +183,4 @@ You can change the source code of enum manually here, and Studio can read it bac
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_19.png)
 
-[next →](Creating-the-database) 
+[next →](Creating-the-Database) 
