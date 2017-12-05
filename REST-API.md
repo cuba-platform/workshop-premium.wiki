@@ -1,4 +1,5 @@
-Often enterprise systems have more than one client. In our example, we have web client for our back office staff. In the future, we could come with an idea of having a mobile application for our customers. For this purpose, CUBA provides developers with the generic REST API.
+Often enterprise systems have more than one client. In our example, we have web client for our back office staff. In the future, we could come with an idea of having a mobile application for our customers. For this purpose, CUBA provides developers with the [generic REST API](https://doc.cuba-platform.com/manual-latest/rest_api_v2.html).
+
 REST API is enabled by default in the web client, thus we can use it right now for a simple web page that will show the list of recent orders for a logged in user.
 
 Our page will consist of login form and list of recent orders.
@@ -83,7 +84,7 @@ function login() {
 }
 ```
 
-### Add method to OrderService
+### Add Method to OrderService
 
 We already have a `calculateAmount()` method in `OrderService`, but it requires an Order instance as a parameter. 
 As far as we will get only the order ID by the GET request, let’s create another `calculateAmount()` implementation with `UUID orderId` as a parameter:
@@ -115,7 +116,7 @@ public BigDecimal calculateAmount(UUID orderId){
 
 ### Service Method Invocation (GET)
 
-Before being executed with the REST API, a service method invocation must be allowed in the configuration file. Create the `rest-services.xml` file in the main package of the **web** module (e.g. `com.company.workshop`):
+Before being executed with the REST API, a [service method invocation](https://doc.cuba-platform.com/manual-latest/rest_api_v2_ex_service_get.html) must be allowed in the configuration file. Create the `rest-services.xml` file in the main package of the **web** module (e.g. `com.company.workshop`):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -174,7 +175,7 @@ function loadRecentOrders() {
 }
 ```
 
-### REST API: result
+### REST API: Result
 
 And if we try to log in using default _login: admin_ and _password: admin_, we will see our orders list:
 
