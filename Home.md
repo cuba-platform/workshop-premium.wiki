@@ -16,7 +16,7 @@ This Hands-on-Lab covers basic and most used features of the CUBA Platform, incl
 
       2.1 [Generating the data model](Data-model)
 
-      2.2 [Creating the database](Creating-the-data-model)      
+      2.2 [Creating the database](Creating-the-database)      
 
 1. AUTO-GENERATED CRUD UI
 
