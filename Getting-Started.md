@@ -53,7 +53,7 @@ You can hide/show the Help panel using menu **Help** - **Show help panel**.
 
     ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_06.png)
 
-1. Select the checkboxes for **reports**, **fts** (full-text search) and **charts** in the **App components** section.
+1. Select the checkboxes for **reports**, **fts** (full-text search) and **charts** in the [**App components**](https://doc.cuba-platform.com/manual-latest/app_components.html) section.
 
 1. Click OK in the upper part of the page. 
 1. Studio will warn us about changing the project build file, just click OK.
