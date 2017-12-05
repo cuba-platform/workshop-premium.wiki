@@ -60,3 +60,5 @@ Reopen Application — Mechanics mechanic browser.
 Now we know exactly who should get a bonus.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/CH_06.png)
+
+[next →](Reporting)
