@@ -182,3 +182,5 @@ You can change the source code of enum manually here, and Studio can read it bac
 1. Click **OK** to save the entity
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_19.png)
+
+[next →](Creating-the-data-model) 
