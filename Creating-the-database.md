@@ -12,3 +12,5 @@
 Studio outputs process stages to the log. When **Build Successful** message is shown, our DB is created.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DB_02.png)
+
+[next →](Auto-generated-CRUD-UI)
