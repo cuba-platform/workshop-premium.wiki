@@ -61,3 +61,5 @@ You can hide/show the Help panel using menu **Help** - **Show help panel**.
     ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_07.png)
 
     Studio will automatically add necessary dependencies and regenerate project files for IDE.
+
+[next →](Data-model) 
