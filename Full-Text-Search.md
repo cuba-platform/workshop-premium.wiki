@@ -69,3 +69,5 @@ But what if we want to search only for spare parts?
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_07.png)
 
 So, now mechanics will be able to find spare parts by description quickly.
+
+[next →](Audit) 
