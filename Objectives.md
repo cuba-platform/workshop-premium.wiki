@@ -4,4 +4,4 @@ Estimated time to complete this lab is 3 hours.
 
 The estimation is given for developers, who have general (basic) knowledge of Java SE.
 
-[next ->](https://github.com/gerlandiya/workshop-premium/wiki/Functional-specification)
+[next →](https://github.com/gerlandiya/workshop-premium/wiki/Functional-specification)
