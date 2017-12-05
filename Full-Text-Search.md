@@ -1,11 +1,11 @@
 Our system stores information about spare parts, but there are quite a few of them. It would be useful to search them simply by typing a string like we google in a browser.
 
-The CUBA Platform includes the **Full-Text Search** module based on Apache Lucene. It indexes content, including files of different formats, and enables text search using this index.
+The CUBA Platform includes the [**Full-Text Search**](https://doc.cuba-platform.com/fts-latest/) module based on Apache Lucene. It [indexes](https://doc.cuba-platform.com/fts-latest/indexing.html) content, including files of different formats, and enables text [search](https://doc.cuba-platform.com/fts-latest/search.html) using this index.
 Search results are filtered according to security constraints.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_01.png)
 
-### Add spare parts
+### Add Spare Parts
 
 1. Open Application — Spare Parts from the menu
 1. Add some spare parts
@@ -13,7 +13,7 @@ Search results are filtered according to security constraints.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_02.png)
 
-## Configure FTS index
+## Configure FTS Index
 
 1. Switch back to Studio
 1. Go to **Others** section of the navigation panel
@@ -23,7 +23,7 @@ Search results are filtered according to security constraints.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_03.png)
 
-## Enable Full-Text Search for the application
+## Enable Full-Text Search for the Application
 
 The further configuration will be done via the CUBA interface.
 
@@ -35,7 +35,7 @@ The further configuration will be done via the CUBA interface.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_04.png)
 
-## Add records to index
+## Add Records to Index
 
 1. Scroll down to see `reindexAll()` and `processQueue()` methods of **FtsManager**
 1. Invoke the FtsManager `reindexAll()` method
@@ -45,7 +45,7 @@ The further configuration will be done via the CUBA interface.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_05.png)
 
-## FTS in action
+## FTS in Action
 
 1. **Log out** of the system
 1. **Log in** again
@@ -55,7 +55,7 @@ The further configuration will be done via the CUBA interface.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FTS_06.png)
 
-## FTS integration with filters
+## FTS Integration with [Filters](https://doc.cuba-platform.com/manual-latest/gui_Filter.html#gui_Filter_fts)
 
 But what if we want to search only for spare parts?
 
