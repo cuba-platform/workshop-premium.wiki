@@ -1,4 +1,6 @@
-It happens when one day someone has accidentally erased the order description. It is not appropriate to call the client on the phone, apologize and ask them to repeat the what needs to be done. Let’s see how this can be avoided. CUBA has a built-in mechanism to track entity changes, which you can configure to track operations with critical system data.
+It happens when one day someone has accidentally erased the order description. It is not appropriate to call the client on the phone, apologize and ask them to repeat the what needs to be done. Let’s see how this can be avoided. 
+
+CUBA has a built-in mechanism to [track entity changes](https://doc.cuba-platform.com/manual-latest/entity_log.html), which you can configure to track operations with critical system data.
 Let’s apply it to logging order changes.
 
 1. Open Administration — Entity log from the menu
@@ -12,7 +14,7 @@ Let’s apply it to logging order changes.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/AU_01.png)
 
-## Audit in action
+## Audit in Action
 
 1. Let's change an order description (or even clean it up)
 1. Go back to the **View** tab of Administration — Entity Log page
