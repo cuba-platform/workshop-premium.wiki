@@ -2,19 +2,23 @@ It happens when one day someone has accidentally erased the order description. I
 Let’s apply it to logging order changes.
 
 1. Open Administration — Entity log from the menu
-1. Go to the Setup tab
-1. Click Create
+1. Go to the **Setup** tab
+1. Click **Create**
 1. Set 
-    * Name: Order (workshop$Order)
-    * Auto: true
+    * Name: **Order** (`workshop$Order`)
+    * Auto: `true`
     * Attributes: all
-1. Click Save
+1. Click **Save**
+
+![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/AU_01.png)
 
 ## Audit in action
 
 1. Let's change an order description (or even clean it up)
-1. Go back to the View tab of Administration — Entity Log page
-1. Click Clear to reset security records filter
-1. Click Search
+1. Go back to the **View** tab of Administration — Entity Log page
+1. Click **Clear** to reset security records filter
+1. Click **Search**
 
 The table shows changes and the user that made them, the changed fields and their new values. By sorting the changes by date and filtering them for a particular record, we’ll be able to restore the entire chronology of events.
+
+![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/AU_02.png)
