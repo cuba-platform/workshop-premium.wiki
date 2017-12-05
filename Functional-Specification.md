@@ -10,7 +10,7 @@ The application should meet the following requirements:
 
  ![Data model](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FS_01.png)
 
-## Application features
+## Application Features
 
 Our application will:
 
