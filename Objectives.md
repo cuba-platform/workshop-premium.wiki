@@ -4,4 +4,4 @@ Estimated time to complete this lab is 3 hours.
 
 The estimation is given for developers, who have general (basic) knowledge of Java SE.
 
-[next →](Functional-specification)
+[next →](Functional-Specification)
