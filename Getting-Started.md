@@ -31,7 +31,7 @@ CUBA Studio is a web-based development tool that:
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_03.png)
 
-## Create a new project
+## Create a New Project
 
 1. Click **Create New** on welcome screen
 1. Fill up project name: _workshop_
@@ -39,7 +39,7 @@ CUBA Studio is a web-based development tool that:
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/GS_04.png)
 
-## CUBA Studio workspace
+## CUBA Studio Workspace
 
 Using CUBA Studio you can easily create Entities, Screens and stubs for Services.
 You can hide/show the Help panel using menu **Help** - **Show help panel**.
@@ -62,4 +62,4 @@ You can hide/show the Help panel using menu **Help** - **Show help panel**.
 
     Studio will automatically add necessary dependencies and regenerate project files for IDE.
 
-[next →](Data-model) 
+[next →](Data-Model) 
