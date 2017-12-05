@@ -23,3 +23,6 @@ Our application will:
 * Allow us to create mobile applications or website using REST API
 
 Just three hours, and we are ready for production!
+
+[next →](https://github.com/gerlandiya/workshop-premium/wiki/Development-environment)
+
