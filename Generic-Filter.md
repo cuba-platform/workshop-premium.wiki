@@ -1,4 +1,4 @@
-# Filter component
+# Filter Component
 
 1. Add a few orders to the system
 1. Click **Add search condition**
@@ -11,6 +11,6 @@
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_07.png)
 
-The filter is a versatile generic tool for filtering lists of entities, typically used on browser screens. It enables quick data filtering by arbitrary conditions and saving them for repeated use.
+The [Filter](https://doc.cuba-platform.com/manual-latest/gui_Filter.html) is a versatile generic tool for filtering lists of entities, typically used on browser screens. It enables quick data filtering by arbitrary conditions and saving them for repeated use.
 
 [next →](Actions) 
