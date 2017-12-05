@@ -1,4 +1,4 @@
-A rare business application goes without reports. That’s why our mechanic has asked us to make a report, showing undertaken work for a certain period of time.
+A rare business application goes without reports. That’s why our mechanic has asked us to make a [report](https://doc.cuba-platform.com/reporting-latest/), showing undertaken work for a certain period of time.
 
 1. Open Reports — Reports from the menu
 1. Click **Create — Using wizard**
@@ -10,9 +10,9 @@ A rare business application goes without reports. That’s why our mechanic has 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/R_01.png)
 
-## Report query builder
+## Report Query Builder
 
-**Report Wizard** allows us to create a query using the graphical expressions constructor.
+**Report Wizard** allows us to create a [query](https://doc.cuba-platform.com/reporting-latest/wizard.html) using the graphical expressions constructor.
 
 1. Click **Add**
 1. Select the **Created at** attribute
@@ -25,7 +25,7 @@ A rare business application goes without reports. That’s why our mechanic has 
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/R_02.png)
 
-### Select attributes for report
+### Select Attributes for Report
 
 1. Select Order attributes that the report will contain: **Created At**, **Description**, **Hours Spent**, **Status**
 1. Click **OK**
@@ -37,7 +37,7 @@ Click **Save** to save the report
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/R_04.png)
 
-## Change parameter names
+## Change Parameter Names
 
 The Wizard will open the report editor so that we can make additional changes if needed.
 
@@ -51,9 +51,9 @@ The Wizard will open the report editor so that we can make additional changes if
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/R_05.png)
 
-### Set up cross parameter validation 
+### Set Up Cross Parameter Validation 
 
-It would be a good idea to anticipate the incorrect user input of report parameters. So, let’s create a Groovy script that should check whether parameter values make sense in relation to each other. 
+It would be a good idea to anticipate the incorrect user input of [report parameters](https://doc.cuba-platform.com/reporting-latest/parameters.html). So, let’s create a Groovy script that should check whether parameter values make sense in relation to each other. 
 
 1. Expand **Cross parameters validation** section on the **Parameters and Formats** tab of the report editor.
 1. Enter the script
@@ -72,7 +72,7 @@ if (startDateAfterEndDate) {
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/R_06.png)
 
-## Run report
+## Run Report
 
 1. Expand the **General** report group
 1. Select the report
@@ -84,9 +84,9 @@ if (startDateAfterEndDate) {
 
 The system has generated an XSLX file, we can download it and view its content. Due to the fact that the report templates have the same format as the one that is required for the output, we can easily prepare templates from customer’s report examples.
 
-## Report editor
+## Report Editor
 
-You can also create reports manually using the **Report editor**.  Data can be extracted via SQL, JPQL or even Groovy scripts. The template is created in XLS(X), DOC(X), CSV, HTML, JasperReports formats using standard tools. Report output can be converted to PDF.  
+You can also create reports manually using the [**Report editor**](https://doc.cuba-platform.com/reporting-latest/structure.html).  Data can be extracted via SQL, JPQL or even Groovy scripts. The template is created in XLS(X), DOC(X), CSV, HTML, JasperReports formats using standard tools. Report output can be converted to PDF.  
 
 Also, using the Report editor you can specify users who will have access to the report, and system screens where it should appear.
 
