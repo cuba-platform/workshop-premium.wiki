@@ -183,4 +183,4 @@ You can change the source code of enum manually here, and Studio can read it bac
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_19.png)
 
-[next →](Creating-the-data-model) 
+[next →](Creating-the-database) 
