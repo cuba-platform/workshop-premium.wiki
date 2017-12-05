@@ -1,9 +1,9 @@
-Let’s assume our mechanic uses and likes the application but now he wants to add statistics. He wants a chart showing the number of orders per mechanic to reward them at the end of the month. To implement this functionality we’ll use the **charts** module of the CUBA platform, based on AmCharts.
+Let’s assume our mechanic uses and likes the application but now he wants to add statistics. He wants a chart showing the number of orders per mechanic to reward them at the end of the month. To implement this functionality we’ll use the [**charts**](https://doc.cuba-platform.com/charts-latest/index.html) module of the CUBA platform, based on AmCharts.
 It allows us to display interactive charts in a web application based on system data and specify chart configuration via XML.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/CH_01.png)
 
-## Add chart component to screen
+## Add Chart Component to Screen
 
 Let’s place the work distribution chart on the Mechanics browser screen.
 
@@ -17,9 +17,9 @@ Let’s place the work distribution chart on the Mechanics browser screen.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/CH_02.png)
 
-## Load data for chart
+## Load Data for Chart
 
-To load data for our chart, let’s create a new datasource of `ValueCollectionDatasource` type.
+To [load data](https://doc.cuba-platform.com/charts-latest/chart_data_binding.html) for our chart, let’s create a new datasource of [`ValueCollectionDatasource`](https://doc.cuba-platform.com/manual-latest/value_datasources.html) type.
 
 1. Open the DATASOURCES tab and click **New**
 1. Select `ValueCollectionDatasource` type in the Type field
@@ -36,7 +36,7 @@ Go back to the LAYOUT tab and set the newly created datasource for the chart.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/CH_04.png)
 
-## Adding legend for chart
+## Adding Legend for Chart
 
 1. Go to the XML tab 
 1. Add **titleField** and **valueField** attributes to the chart element
