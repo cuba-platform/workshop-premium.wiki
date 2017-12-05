@@ -23,3 +23,5 @@ The platform has standard actions for common operations: **Create**, **Edit**, *
 1. Click **Excel** to export your orders to an XLSX file
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_09.png)
+
+[next →](Security)
