@@ -16,3 +16,5 @@
 1. Click Install
 
     ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/D-ENV_03.png)
+
+[next →](Getting-started)
