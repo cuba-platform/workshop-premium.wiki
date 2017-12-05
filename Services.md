@@ -127,3 +127,5 @@ public class OrderEdit extends AbstractEditor<Order> {
 We can see a newly calculated value of the amount in the table:
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/S_07.png)
+
+[next →](Charts) 
