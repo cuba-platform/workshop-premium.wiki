@@ -7,13 +7,13 @@ Our page will consist of login form and list of recent orders.
 1. Create `orders.html` and `orders.js` in the web module: `/modules/web/web/VAADIN/orders.html`
 1. Add `jquery-3.1.1.min.js` and `bootstrap.min.css` prerequisites.
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/RA_01.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/RA_01.png)
 
 ### REST API: orders.html
 
 Let’s implement our page. Our HTML form will consist of 2 fields: login and password.  We will send the login request to REST API on Submit button click:
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/RA_02.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/RA_02.png)
 
 ```html
 <!DOCTYPE html>
@@ -129,7 +129,7 @@ Before being executed with the REST API, a [service method invocation](https://d
 </services>
 ```
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/RA_03.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/RA_03.png)
 
 Then define the `rest-services.xml` file in the application properties file of the web module (**web-app.properties**):
 
@@ -137,7 +137,7 @@ Then define the `rest-services.xml` file in the application properties file of t
 cuba.rest.servicesConfig = +com/company/workshop/rest-services.xml 
 ```
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/RA_04.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/RA_04.png)
 
 ### REST API: orders.js
 
@@ -179,6 +179,6 @@ function loadRecentOrders() {
 
 And if we try to log in using default _login: admin_ and _password: admin_, we will see our orders list:
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/RA_05.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/RA_05.png)
 
 [finish →](Summary)

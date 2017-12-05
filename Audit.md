@@ -12,7 +12,7 @@ Let’s apply it to logging order changes.
     * Attributes: all
 1. Click **Save**
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/AU_01.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/AU_01.png)
 
 ## Audit in Action
 
@@ -23,6 +23,6 @@ Let’s apply it to logging order changes.
 
 The table shows changes and the user that made them, the changed fields and their new values. By sorting the changes by date and filtering them for a particular record, we’ll be able to restore the entire chronology of events.
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/AU_02.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/AU_02.png)
 
 [next →](REST-API) 

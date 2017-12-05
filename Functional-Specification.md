@@ -8,7 +8,7 @@ The application should meet the following requirements:
 *  Provide API for a mobile client
 *  Present data in the form of reports and charts
 
- ![Data model](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/FS_01.png)
+ ![Data model](https://github.com/cuba-platform/workshop-premium/master/screenshots/FS_01.png)
 
 ## Application Features
 

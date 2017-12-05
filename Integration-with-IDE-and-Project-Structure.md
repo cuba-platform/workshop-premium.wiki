@@ -7,7 +7,7 @@ Keep your application up and running and follow the steps:
 
 The project will come up in the IDE.
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/IDE_01.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/IDE_01.png)
 
 ## Project Structure
 
@@ -17,7 +17,7 @@ You can have other clients in your projects, such as a desktop application or a 
 
 The project root directory contains the application build scripts. Applications are [built](https://doc.cuba-platform.com/manual-latest/build.gradle.html) using Gradle.
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/IDE_02.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/IDE_02.png)
 
 # CUBA Studio IDE Integration
 
@@ -25,7 +25,7 @@ The project root directory contains the application build scripts. Applications 
 1. Select the `order-edit.xml` screen
 1. Click the **IDE** button on top of the section
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/IDE_03.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/IDE_03.png)
 
 IntelliJ IDEA will open the `order-edit.xml` file. We can edit any file of the project manually using IntelliJ IDEA (or your favourite IDE).
 
@@ -47,7 +47,7 @@ public class OrderEdit extends AbstractEditor<Order> {
 }
 ```
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/IDE_04.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/IDE_04.png)
 
 # Hot Deploy
 
@@ -57,6 +57,6 @@ public class OrderEdit extends AbstractEditor<Order> {
 1. We see our changes, although we haven’t restarted the server
 1. CUBA Studio automatically detects and hot-deploys changes, except for the data model, which saves a lot of time while UI development
 
-![](https://github.com/cuba-platform/workshop-premium/blob/master/screenshots/IDE_05.png)
+![](https://github.com/cuba-platform/workshop-premium/master/screenshots/IDE_05.png)
 
 [next →](Services)
