@@ -1,13 +1,14 @@
-# Login screen
+# Login Screen
 
-The system login screen has appeared. This is a standard CUBA screen, which can be customized, as everything in CUBA, to meet specific requirements.
+The system [login screen](https://doc.cuba-platform.com/manual-latest/login_screen.html) has appeared. This is a standard CUBA screen, which can be customized, as everything in CUBA, to meet specific requirements.
 
 1. Click **Submit** to login
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_01.png)
 
-### Orders browser
-Since we have not changed the application menu, our items are displayed by default under the Application menu.
+### Orders Browser
+
+Since we have not changed the application [menu](https://doc.cuba-platform.com/manual-latest/menu.xml.html), our items are displayed by default under the Application menu.
 
 1. Open Application — Orders from the menu
 
@@ -15,7 +16,7 @@ Since we have not changed the application menu, our items are displayed by defau
 
 This is a standard browser screen with a filter on top and a table below.
 
-### Order editor
+### Order Editor
 
 1. Click **Create** and enter the description
 1. Select Status: New
@@ -23,7 +24,7 @@ This is a standard browser screen with a filter on top and a table below.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_03.png)
 
-## Clients browser
+## Clients Browser
 
 So far we don’t have any clients. Let's create one.
 
@@ -37,7 +38,7 @@ So far we don’t have any clients. Let's create one.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_04.png)
 
-## Assign mechanic for the order
+## Assign Mechanic for the Order
 
 You are now back to the Order editor screen
 
@@ -52,7 +53,7 @@ You are now back to the Order editor screen
 
 You can go back to any of opened screens using the navigation at the top of the screen.
 
-### CRUD application
+### CRUD Application
 
 1. Fulfil some description and set the New status 
 1. Click **OK** to save the order
@@ -64,4 +65,4 @@ This is a small working CRUD application that writes data to the database and al
 We can search for orders using our Filter.
 Table component enables us to hide and change the width of columns. Also, our table is sortable.
 
-[next →](Generic-filter) 
+[next →](Generic-Filter) 
