@@ -12,3 +12,5 @@
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/FL_07.png)
 
 The filter is a versatile generic tool for filtering lists of entities, typically used on browser screens. It enables quick data filtering by arbitrary conditions and saving them for repeated use.
+
+[next →](Actions) 
