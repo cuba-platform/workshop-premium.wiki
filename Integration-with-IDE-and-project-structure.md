@@ -56,3 +56,5 @@ public class OrderEdit extends AbstractEditor<Order> {
 1. CUBA Studio automatically detects and hot-deploys changes, except for the data model, which saves a lot of time while UI development
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/IDE_05.png)
+
+[next →](Services)
