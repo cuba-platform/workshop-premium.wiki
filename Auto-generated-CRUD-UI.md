@@ -1,8 +1,8 @@
-# Screens scaffolding
+# Screens Scaffolding
 
 ## Screens for SpareParts
 
-Let’s create the standard browser and editor screens for the `SparePart` entity.
+Let’s create the standard browser and editor for the `SparePart` entity.
 
 1. Select `SparePart` on the DATA MODEL section
 1. Click **New -> Generic UI screen**
@@ -11,15 +11,15 @@ Let’s create the standard browser and editor screens for the `SparePart` entit
 
 On this screen, we can specify the type of the screen, where to place the screens, which menu item will be used to open the browser screen.
 The following terminology is used:
-*  Browser screen — screen with list of records
-*  Editor screen — simple edit form for record
+*  [Browser screen](https://doc.cuba-platform.com/manual-latest/screen_lookup.html) — screen with list of records
+*  [Editor screen](https://doc.cuba-platform.com/manual-latest/screen_edit.html) — simple edit form for record
 
 1. Select the **Entity browser and editor screens** template
 1. Click **Create**
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/UI_02.png)
 
-### Screen designer
+### Screen Designer
 
 Studio has generated 2 screens. Let’s have a look at `sparepart-edit.xml`.
 1. Select `sparepart-edit.xml` in the GENERIC UI section
@@ -29,7 +29,7 @@ Studio has generated 2 screens. Let’s have a look at `sparepart-edit.xml`.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/UI_03.png)
 
-### Data binding
+### Data Binding
 
 Components are connected with datasources which are configurable from the DATASOURCES tab. Datasources use JPQL queries to load data.
 
@@ -39,17 +39,17 @@ Components are connected with datasources which are configurable from the DATASO
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/UI_04.png)
 
-### Declarative UI definition
+### Declarative UI Definition
 
-UI is described declaratively using XML, we can see an example of the descriptor in the XML tab.
+UI is described declaratively using XML, we can see an example of the [descriptor](https://doc.cuba-platform.com/manual-latest/screen_xml.html) in the XML tab.
 The XML view is synchronized with the graphical design, and if we make changes in XML, then the graphical view will be updated, and vice versa.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/UI_05.png)
 
-### Screen controller
+### Screen Controller
 
 1. Go to the CONTROLLER tab
-1. Apart from XML, Studio creates a controller for each screen, which is a Java class that implements the logic and handling component events
+1. Apart from XML, Studio creates a [controller](https://doc.cuba-platform.com/manual-latest/screen_controller.html) for each screen, which is a Java class that implements the logic and handling component events
 1. Click **Close**
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/UI_06.png)
@@ -66,9 +66,9 @@ The XML view is synchronized with the graphical design, and if we make changes i
 
 ## Screens for Mechanic
 
-### View. Loading of entity graphs from DB
+### View. Loading of Entity Graphs from DB
 
-The `Mechanic` entity is linked to `User`. So, we need to load related `User` entity to display it in the browser and editor screens. In CUBA, this is done via special object —  _View_, which describes what entity attributes should be loaded from the database. 
+The `Mechanic` entity is linked to `User`. So, we need to load related `User` entity to display it in the browser and editor screens. In CUBA, this is done via special object —  [_View_](https://doc.cuba-platform.com/manual-latest/views.html), which describes what entity attributes should be loaded from the database. 
 Let’s create a view for the `Mechanic` entity, which will include `User`.
 
 1. Select the `Mechanic` entity
@@ -80,7 +80,7 @@ Let’s create a view for the `Mechanic` entity, which will include `User`.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/UI_08.png)
 
-### Generate screens for Mechanic
+### Generate Screens for Mechanic
 
 1. Select the `Mechanic` entity
 1. Click **New -> Generic UI screen**
@@ -92,7 +92,7 @@ Let’s create a view for the `Mechanic` entity, which will include `User`.
 
 ## Screens for Order
 
-### View for Order browser and editor
+### View for Order Browser and Editor
 
 Now we need to create screens for the `Order` entity. We’ll also need to create a special view.
 
@@ -106,7 +106,7 @@ Now we need to create screens for the `Order` entity. We’ll also need to creat
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/UI_10.png)
 
-### Generate screens for the Order entity
+### Generate Screens for the Order Entity
 
 1. Select the `Order` entity
 1. Click **New -> Generic UI screen**
@@ -116,7 +116,7 @@ Now we need to create screens for the `Order` entity. We’ll also need to creat
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/UI_11.png)
 
-# Let's test it
+# Let's Test It
 
 Our application is done, of course, to a first approximation.
 Let’s compile and launch it!
@@ -127,4 +127,4 @@ Let’s compile and launch it!
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/UI_12.png)
 
-[next →](First-launch-and-CRUD) 
+[next →](First-Launch-and-CRUD) 
