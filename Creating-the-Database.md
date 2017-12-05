@@ -1,4 +1,4 @@
-### Generate DB scripts
+### Generate DB Scripts
 
 1. Click the **Generate DB scripts** link at the bottom of the DATA MODEL section
 1. CUBA Studio has [generated a script](https://doc.cuba-platform.com/manual-latest/db_scripts.html) to create tables and constraints
@@ -7,7 +7,7 @@
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DB_01.png)
 
-### Create database
+### Create Database
 
 1. Invoke the **Run —> Create database** action from the menu to create a database
 1. CUBA Studio warns us that the old DB will be deleted, click **OK**
