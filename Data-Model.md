@@ -14,7 +14,7 @@ and manage other options.
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/DM_02.png)
 
-Our class inherits `StandardEntity` ̶  the service class which supports Soft Deletion and contains a number of platform internal attributes (`createTs`, `createdBy` and others).
+Our class inherits [`StandardEntity`](https://doc.cuba-platform.com/manual-latest/base_entity_classes.html) ̶  the service class which supports [soft deletion](https://doc.cuba-platform.com/manual-latest/soft_deletion.html) and contains a number of platform internal attributes (`createTs`, `createdBy` and others).
 
 ### Attribute editor
 
@@ -36,7 +36,7 @@ Similarly, we add `phoneNumber` and `email`.
 
 ### Instance name
 
-The Instance name is a default string representation of Entity for user interface (tables, dropdown lists, etc).
+The [instance name](https://doc.cuba-platform.com/manual-latest/entity_class_annotations.html#namePattern_annotation) is a default string representation of Entity for user interface (tables, dropdown lists, etc).
 1. Go to the INSTANCE NAME tab
 1. Select `name` and `phoneNumber`
 
@@ -69,7 +69,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 1. Set **Attribute type**: _ASSOCIATION_
 1. Set Type: _User [sec$User]_
  
-    The `User` entity is a standard entity used to operate with system users in the CUBA Platform.
+    The [`User`](https://doc.cuba-platform.com/manual-latest/users.html) entity is a standard entity used to operate with system users in the CUBA Platform.
 
 1. Set Cardinality: _MANY_TO_ONE_
 1. Select **Mandatory** checkbox
@@ -114,7 +114,7 @@ This tab illustrates preview of SQL script for corresponding table creation.
 
 # OrderStatus enum
 
-To create the `Order` entity we’ll need to create the `OrderStatus` enum first.
+To create the `Order` entity we’ll need to create the `OrderStatus` [enum](https://doc.cuba-platform.com/manual-latest/enum_attributes.html) first.
 
 1. Go to the DATA MODEL section in the navigation panel and click **New -> Enumeration**
 1. Enter **Class Name**: _OrderStatus_
