@@ -24,5 +24,5 @@ Our application will:
 
 Just three hours, and we are ready for production!
 
-[next →](https://github.com/gerlandiya/workshop-premium/wiki/Development-environment)
+[next →](Development-environment)
 
