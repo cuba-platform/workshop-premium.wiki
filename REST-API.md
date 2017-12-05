@@ -179,3 +179,5 @@ function loadRecentOrders() {
 And if we try to log in using default _login: admin_ and _password: admin_, we will see our orders list:
 
 ![](https://github.com/gerlandiya/workshop-premium/blob/master/screenshots/RA_05.png)
+
+[next →](Summary)
